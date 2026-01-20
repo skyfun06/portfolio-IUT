@@ -32,34 +32,42 @@ const phrases = [
     "Hello, I'm the Next Developer"
 ];
 
-const project = document.getElementById("bamboorush");
-const popup = document.getElementById("popup");
-const closeBtn = document.getElementById("closeBtn");
+const projectCards = document.querySelectorAll("[data-popup-target]");
 
-project.addEventListener("click", () => {
-    popup.style.display = "flex";
-    setTimeout(() => popup.classList.add("active"), 10); // petite latence pour trigger l'anim
+function openPopup(popup) {
+    if (!popup) return;
+    popup.classList.add("active");
     header.style.display = "none";
-});
+}
 
-closeBtn.addEventListener("click", () => {
+function closePopup(popup) {
+    if (!popup) return;
     popup.classList.remove("active");
     header.style.display = "flex";
+}
 
-    setTimeout(() => {
-        if(!popup.classList.contains("active")) popup.style.display = "none";
-    }, 400); // durée synchro avec la transition CSS
+projectCards.forEach((card) => {
+    const popupId = card.getAttribute("data-popup-target");
+    const popup = document.getElementById(popupId);
+
+    card.addEventListener("click", () => openPopup(popup));
 });
 
-popup.addEventListener("click", (e) => {
-    if(e.target === popup) {
-        popup.classList.remove("active");
-        header.style.display = "flex";
-
-        setTimeout(() => {
-            if(!popup.classList.contains("active")) popup.style.display = "none";
-        }, 400);
+const popups = document.querySelectorAll(".popup");
+popups.forEach((popup) => {
+    const closeBtn = popup.querySelector(".closeBtn");
+    if (closeBtn) {
+        closeBtn.addEventListener("click", (e) => {
+            e.stopPropagation();
+            closePopup(popup);
+        });
     }
+
+    popup.addEventListener("click", (e) => {
+        if (e.target === popup) {
+            closePopup(popup);
+        }
+    });
 });
 
 const element = document.getElementById("typewriter");
