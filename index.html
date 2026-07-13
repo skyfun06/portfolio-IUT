@@ -1,12 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
+    <title>Borrelli Louis — Candidature Licence Informatique</title>
 
-    <link rel="stylesheet" href="/style/reset.css?v=1.0"> 
-    <link rel="stylesheet" href="/style/index.css?v=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/style/index.css?v=2.0">
 
     <script src="script/index.js" defer></script>
 
@@ -22,537 +25,290 @@
     </script>
 </head>
 <body>
-    <header>
+
+<header>
+    <nav class="wrap">
+        <div class="logo">&lt;/&gt; Borrelli Louis <span class="tag">L1 INFO</span></div>
+        <div class="navlinks">
+            <a href="#projets">Projets</a>
+            <a href="#parcours">Parcours</a>
+            <a href="#motivations">Motivations</a>
+            <a href="#contact" class="nav-cta">Me contacter</a>
+        </div>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="wrap hero-grid">
         <div>
-            <a id="title-header">
-                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-code-xml-icon lucide-code-xml"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg>
-                Borrelli Louis Portfolio 
-            </a>
-            <div id="links">
-                <a href="#accueil" class="link">Accueil</a>
-                <a href="#projects-section" class="link">Projets</a>
-                <a href="#timeline-section" class="link">Parcours</a>
-                <a href="#motivation-section" class="link">Motivation</a>
-                <a href="#contact" class="link">Contact</a>
-                <div class="theme-switch" id="theme-switch">
-                    <div class="thumb">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun-icon lucide-sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
-                    </div>
-                </div>  
-                <div id="open-ham-menu">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu-icon lucide-menu"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg>
-                </div>  
-                <div id="close-ham-menu">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x-icon lucide-x"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
-                </div>
+            <span class="eyebrow">Candidature Licence Informatique 2026 · Université Côte d'Azur</span>
+            <h1>Je code depuis mes<br><span>11 ans.</span> La fac, c'est<br>la suite logique.</h1>
+            <p class="lead">Autodidacte depuis la 6ème, j'ai appris en construisant : des sites, des outils, un jeu en production. Aujourd'hui je veux structurer cette pratique avec une vraie formation en informatique — à Valrose.</p>
+            <div class="cta-row">
+                <a href="#projets" class="btn-primary">Voir mes projets →</a>
+                <a href="#contact" class="btn-ghost">Me contacter</a>
             </div>
         </div>
-        <div id="ham-menu">
-            <a href="#accueil" class="link">Accueil</a>
-            <a href="#projects-section" class="link">Projets</a>
-            <a href="#timeline-section" class="link">Parcours</a>
-            <a href="#motivation-section" class="link">Motivation</a>
-            <a href="#contact" class="link">Contact</a>
-        </div>
-    </header>
-    <section id="accueil">
-        <div id="hero-accueil">
-            <p id="tag">
-                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles-icon lucide-sparkles"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/><circle cx="4" cy="20" r="2"/></svg>
-                Candidature BUT Informatique 2026
-            </p>
-            <h2 id="typewriter" class="gradient-text"></h2>
-            <p id="description">
-                Étudiant passionné de technologie,
-                créant des projets innovants depuis la Premiere.
-                Prêt à transformer mes idées en solutions numériques concrètes.
-            </p>
-            <div id="buttons">
-                <a href="#projects-sections" id="explore-projects" class="buttons-accueil">
-                    Explorer mes projets
-                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-down-icon lucide-arrow-down"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>               
-                </a>
-                <a href="#contact" id="contact-me-button" class="buttons-accueil">Me contacter</a>
-            </div>
-        </div>
-        <div id="div-infos">
-            <h2>En temps réel</h2>
-            <div id="cards">
-                <div class="card">
-                    <div class="logo-card purple">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-code-icon lucide-code"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg>
-                    </div>
-                    <div class="card-info">
-                        <p>5+</p>
-                        <p>Langages</p>
-                    </div>
-                </div>
-                <div class="card">
-                    <div class="logo-card green">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-globe-icon lucide-globe"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
-                    </div>
-                    <div class="card-info">
-                        <p>3+</p>
-                        <p>Projets Web</p>
-                    </div>
-                </div>
-                <div class="card">
-                    <div class="logo-card purple">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-database-icon lucide-database"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/></svg>
-                    </div>
-                    <div class="card-info">
-                        <p>12+</p>
-                        <p>technologies</p>
-                    </div>
-                </div>
-            </div>
-            <hr>
-            <div id="mastered-language">
-                <p>Langages maîtrisés</p>
-                <div class="language">
-                    <p>Python</p>
-                    <p>JavaScript</p>
-                    <p>HTML/CSS</p>
-                    <p>SQL</p>
-                    <p>Java</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section id="projects-section">
-        <div class="top-section" id="top-project-section">
-            <p class="tag-top-purple">Portfolio</p>
-            <h2>Mes <span class="gradient-text">Projets</span></h2>
-            <p>
-                Découvrez les projets que j'ai réalisés,
-                chacun représentant une étape de mon apprentissage et ma passion
-                pour le développement.
-            </p>
-        </div>
-        <div id="projects">
-            <div class="project" id="project-bamboorush" data-popup-target="popup-bamboorush">
-                <img src="/assets/bamboorush.png" alt="BambooRush" width="330" height="160">
-                <div>
-                    <h3>BambooRush</h3>
-                    <p>Site GPT (Get-Paid-To)</p>
-                    <div id="technologies-used">
-                        <p>HTML/CSS</p>
-                        <p>Javascript</p>
-                        <p>TypeScript</p>
-                        <p class="more-technologies">+1</p>
-                    </div>  
-                    <a href="#">
-                        Voir plus
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-external-link-icon lucide-external-link"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
-                    </a>
-                </div> 
-            </div>
-            <div class="project" id="project-framestudio" data-popup-target="popup-framestudio">
-                <img src="/assets/framestudio.png" alt="FrameStudio" width="330" height="160">
-                <div>
-                    <h3>FrameStudio</h3>
-                    <p>Site GPT (Get-Paid-To)</p>
-                    <div id="technologies-used">
-                        <p>HTML/CSS</p>
-                        <p>Javascript</p>
-                        <p>TypeScript</p>
-                        <p class="more-technologies">+1</p>
-                    </div>  
-                    <a href="#">
-                        Voir plus
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-external-link-icon lucide-external-link"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
-                    </a>
-                </div> 
-            </div>
-            <div class="project" id="project-scanavis" data-popup-target="popup-scanavis">
-                <img src="/assets/scanavis.png" alt="ScanAvis" width="330" height="160">
-                <div>
-                    <h3>ScanAvis</h3>
-                    <p>Application SaaS B2B</p>
-                    <div id="technologies-used">
-                        <p>Next.js</p>
-                        <p>TypeScript</p>
-                        <p>Supabase</p>
-                        <p class="more-technologies">+2</p>
-                    </div>  
-                    <a href="#">
-                        Voir plus
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-external-link-icon lucide-external-link"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
-                    </a>
-                </div> 
-            </div>
-        </div>
-    </section>
-    <section id="timeline-section">
-        <div class="top-section" id="top-timeline-section">
-            <p class="top-tag-green">Mon Parcours</p>
-            <h2>Skills <span class="gradient-text">Journey</span></h2>
-            <p>
-                Une timeline de mon évolution en programmation,
-                de la découverte à la passion.
-            </p>
-        </div>
-        <div class="timeline">
 
-            <div class="container left-container">
-                <svg xmlns="http://www.w3.org/2000/svg" id="first-svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-terminal-icon lucide-terminal"><path d="M12 19h8"/><path d="m4 17 6-6-6-6"/></svg>
-                <div class="text-box">
-                    <p class="left-tag-text-box">Décembre 2023</p>
-                    <h2 class="left-title-timeline">Découverte du HTML & CSS</h2>
-                    <p>Premiers pas dans la création de pages web statiques. Apprentissage des bases du langage HTML pour structurer une page, et du CSS pour mettre en forme contenu et mise en page. Début d’un intérêt pour le design web et l’ergonomie.</p>
-                    <span class="left-container-arrow"></span>
-                </div>
+        <div class="term">
+            <div class="term-bar">
+                <span></span><span></span><span></span>
+                <span class="tt">~/borrelli — zsh</span>
             </div>
+            <div class="term-body">
+                <div class="term-line"><span class="p">$</span> whoami</div>
+                <div class="term-out">borrelli-louis</div>
 
-            <div class="container right-container">
-                <svg xmlns="http://www.w3.org/2000/svg" id="second-svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-globe-icon lucide-globe"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
-                <div class="text-box">
-                    <p class="right-tag-text-box">Février 2024</p>
-                    <h2>Création d’un mini-site interactif “Présentation perso”</h2>
-                    <p>Réalisation d’un premier site complet présentant mes centres d’intérêt. Mise en place d’un menu, d’ancres de navigation, optimisation du responsive et intégration de ma première galerie d’images. Ce projet m’a permis de comprendre la logique d’organisation d’un code propre et réutilisable</p>
-                    <span class="right-container-arrow"></span>
+                <div class="term-line"><span class="p">$</span> cat stack.txt</div>
+                <div class="term-tags">
+                    <span>Python</span><span>JavaScript</span><span>TypeScript</span>
+                    <span>HTML/CSS</span><span>SQL</span><span>Java</span>
                 </div>
-            </div>
 
-            <div class="container left-container">
-                <svg xmlns="http://www.w3.org/2000/svg" id="third-svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-rocket-icon lucide-rocket"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>
-                <div class="text-box">
-                    <p class="left-tag-text-box">mars 2024</p>
-                    <h2 class="left-title-timeline">Découverte du JavaScript et premières fonctionnalités dynamiques</h2>
-                    <p>Apprentissage des bases du JavaScript afin d’ajouter des interactions au sein de mes pages (burger menu, dark mode, formulaire interactif, animations simples). Réalisation de plusieurs mini-projets pour pratiquer. Appropriation progressive du DOM et des événements utilisateurs.</p>
-                    <span class="left-container-arrow"></span>
-                </div>
-            </div>
-
-            <div class="container right-container">
-                <svg xmlns="http://www.w3.org/2000/svg" id="fourth-svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-code-icon lucide-code"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg>
-                <div class="text-box">
-                    <p class="right-tag-text-box">Octobre 2025</p>
-                    <h2>Projet “BambooRush” – Site web complet / Design & développement</h2>
-                    <p>Création d’un projet plus ambitieux avec une structure moderne. Utilisation de composants réutilisables, animations fluides, responsive design et optimisation visuelle. Mise en place d’un formulaire fonctionnel via EmailJS et intégration d’assets graphiques personnalisés. Travail orienté portfolio.</p>
-                    <span class="right-container-arrow"></span>
-                </div>
-            </div>
-
-             <div class="container left-container">
-                <svg xmlns="http://www.w3.org/2000/svg" id="fifth-svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-graduation-cap-icon lucide-graduation-cap"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg>
-                <div class="text-box">
-                    <p class="left-tag-text-box">Décembre 2025 - Janvier 2026</p>
-                    <h2 class="left-title-timeline">Candidature en BUT Informatique</h2>
-                    <p>Construction d’un portfolio structuré afin de mettre en valeur mes projets, ma progression et mon intérêt pour le développement web & logiciel. Motivation à poursuivre mes études pour évoluer vers des projets plus techniques (algorithmique, programmation orientée objet, bases de données…).</p>
-                    <span class="left-container-arrow"></span>
-                </div>
-            </div>
-
-        </div>
-    </section>
-    <section id="motivation-section">
-        <div class="top-section" id="top-motivation-section">
-            <p class="tag-top-purple">Mes Motivations</p>
-            <h2>Pourquoi le <span class="gradient-text">BUT Informatique</span> ?</h2>
-            <p>Une formation qui correspond parfaitement à mes aspirations et ma passion pour la technologie.</p>
-        </div>
-        <div id="motivations">
-            <div class="motivation">
-                <div>
-                    <svg xmlns="http://www.w3.org/2000/svg" width="35" height="35" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-code-xml-icon lucide-code-xml"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg>
-                </div>
-                <p>Passion du Code</p>
-                <p>
-                    Créer des solutions logicielles me passionne.
-                    Chaque ligne de code est une opportunité de résoudre un problème.
-                </p>
-            </div>
-            <div class="motivation">
-                <div>
-                    <svg xmlns="http://www.w3.org/2000/svg" width="35" height="35" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cpu-icon lucide-cpu"><path d="M12 20v2"/><path d="M12 2v2"/><path d="M17 20v2"/><path d="M17 2v2"/><path d="M2 12h2"/><path d="M2 17h2"/><path d="M2 7h2"/><path d="M20 12h2"/><path d="M20 17h2"/><path d="M20 7h2"/><path d="M7 20v2"/><path d="M7 2v2"/><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="8" y="8" width="8" height="8" rx="1"/></svg>
-                </div>
-                <p>Systèmes & Architecture</p>
-                <p>
-                    Comprendre comment fonctionnent les systèmes informatiques me fascine,
-                    du hardware au software.
-                </p>
-            </div>
-            <div class="motivation">
-                <div>
-                   <svg xmlns="http://www.w3.org/2000/svg" width="35" height="35" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-brain-icon lucide-brain"><path d="M12 18V5"/><path d="M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4"/><path d="M17.598 6.5A3 3 0 1 0 12 5a3 3 0 1 0-5.598 1.5"/><path d="M17.997 5.125a4 4 0 0 1 2.526 5.77"/><path d="M18 18a4 4 0 0 0 2-7.464"/><path d="M19.967 17.483A4 4 0 1 1 12 18a4 4 0 1 1-7.967-.517"/><path d="M6 18a4 4 0 0 1-2-7.464"/><path d="M6.003 5.125a4 4 0 0 0-2.526 5.77"/></svg>
-                </div>
-                <p>Algorithmique</p>
-                <p>
-                    L'optimisation et la logique algorithmique sont au cœur de mon intérêt pour l'informatique.
-                </p>
+                <div class="term-line" style="margin-top:16px"><span class="p">$</span> stats --live</div>
+                <div class="stat-row"><span class="k">langages</span><span class="v">5+</span></div>
+                <div class="stat-row"><span class="k">projets web</span><span class="v">3+</span></div>
+                <div class="stat-row"><span class="k">technologies</span><span class="v">12+</span></div>
+                <div class="term-line" style="margin-top:10px"><span class="p">$</span> <span class="cursor"></span></div>
             </div>
         </div>
-        <div id="objectifs-div">
-            <div id="top-objectif">
-                <div>
-                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-target-icon lucide-target"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
-                </div>
-                <p>Objectifs après le BUT</p>
-            </div>
-            <div id="objectifs">
-                <p class="objectif">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-rocket-icon lucide-rocket"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>
-                    Maîtriser le développement full-stack                      
-                </p>
-                <p class="objectif">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-rocket-icon lucide-rocket"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>
-                    Contribuer à des projets open source
-                </p>
-                <p class="objectif">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-rocket-icon lucide-rocket"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>
-                    Développer des applications innovantes
-                </p>
-                <p class="objectif">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-rocket-icon lucide-rocket"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>
-                    Poursuivre en école d'ingénieur ou Master
-                </p>
-            </div>
-            <hr>
-            <p id="bottom-objectifs">
-                "Le BUT Informatique représente pour moi le pont idéal entre passion
-                et professionnalisation, une formation complète qui me permettra de
-                concrétiser mes projets."
-            </p>
+    </div>
+</section>
+
+<section class="projects" id="projets">
+    <div class="wrap">
+        <div class="shead reveal">
+            <span class="tagtxt">Portfolio</span>
+            <h2>Mes <em>Projets</em></h2>
+            <p>Du premier site statique à une application en ligne avec de vrais joueurs — chaque projet est une étape de mon apprentissage.</p>
         </div>
-    </section>
-    <section id="contact">
-        <div class="top-section">
-            <p class="top-tag-green">Contact</p>
-            <h2>Restons en <span class="gradient-text">Contact</span></h2>
+
+        <div class="feature-card reveal">
+            <div class="feature-visual">
+                <img src="/assets/whatitcost.png" alt="Aperçu du jeu WhatItCost">
+                <span class="film-badge">🎬 whatitcost.fr — en ligne</span>
+            </div>
+            <div class="feature-info">
+                <span class="live-dot">PROJET EN PRODUCTION</span>
+                <h3>WhatItCost?</h3>
+                <p>Un jeu web où l'on devine le budget de production de films connus. Mode solo, entre amis, et un défi quotidien avec classement — jusqu'à 25 000 points par partie.</p>
+                <ul>
+                    <li>Multijoueur en temps réel (création de lobby entre amis)</li>
+                    <li>Classement global et défi du jour à durée limitée</li>
+                    <li>Site bilingue FR/EN, données réelles via l'API TMDB</li>
+                </ul>
+                <div class="tagrow">
+                    <span>Next.js</span><span>TypeScript</span><span>API TMDB</span><span>i18n</span>
+                </div>
+                <a href="https://whatitcost.fr/" target="_blank" rel="noopener noreferrer" class="feature-link">Jouer sur whatitcost.fr ↗</a>
+            </div>
+        </div>
+
+        <div class="proj-row reveal">
+            <div class="proj-card">
+                <div class="proj-thumb"><img src="/assets/bamboorush.png" alt="Aperçu du projet BambooRush"></div>
+                <div class="proj-body">
+                    <h4>BambooRush</h4>
+                    <div class="desc">Site GPT (Get-Paid-To)</div>
+                    <div class="tagrow"><span>HTML</span><span>JS</span><span>TS</span></div>
+                    <a href="https://bamboorush.com" target="_blank" rel="noopener noreferrer" class="feature-link">Voir plus →</a>
+                </div>
+            </div>
+            <div class="proj-card">
+                <div class="proj-thumb"><img src="/assets/framestudio.png" alt="Aperçu du projet FrameStudio"></div>
+                <div class="proj-body">
+                    <h4>FrameStudio</h4>
+                    <div class="desc">Vitrine digitale pour restaurants</div>
+                    <div class="tagrow"><span>HTML</span><span>JS</span><span>TS</span></div>
+                    <a href="https://framestudioo.netlify.app/" target="_blank" rel="noopener noreferrer" class="feature-link">Voir plus →</a>
+                </div>
+            </div>
+            <div class="proj-card">
+                <div class="proj-thumb"><img src="/assets/scanavis.png" alt="Aperçu du projet ScanAvis"></div>
+                <div class="proj-body">
+                    <h4>ScanAvis</h4>
+                    <div class="desc">Application SaaS B2B — collecte d'avis clients</div>
+                    <div class="tagrow"><span>Next.js</span><span>TS</span><span>Supabase</span></div>
+                    <a href="https://qr-optimiser.vercel.app/" target="_blank" rel="noopener noreferrer" class="feature-link">Voir plus →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="journey" id="parcours">
+    <div class="wrap">
+        <div class="shead reveal">
+            <span class="tagtxt">Mon Parcours</span>
+            <h2>Skills <em>Journey</em></h2>
+            <p>Le changelog de mon apprentissage, de mes premiers pas en 2021 à ma candidature.</p>
+        </div>
+
+        <div class="changelog reveal">
+            <div class="clog-entry">
+                <div class="clog-date">2021</div>
+                <div class="clog-node"><i></i></div>
+                <div class="clog-card">
+                    <h4>Premiers pas dans le code</h4>
+                    <p>Découverte de la programmation par curiosité, en autodidacte : premiers scripts, petits programmes et logique de base. Le déclic qui a lancé tout le reste.</p>
+                </div>
+            </div>
+            <div class="clog-entry">
+                <div class="clog-date">2022</div>
+                <div class="clog-node"><i></i></div>
+                <div class="clog-card">
+                    <h4>Bases de la programmation</h4>
+                    <p>Apprentissage des fondamentaux — variables, boucles, conditions, fonctions — et multiplication des petits projets d'entraînement. Consolidation progressive de la logique algorithmique.</p>
+                </div>
+            </div>
+            <div class="clog-entry">
+                <div class="clog-date">DÉC 2023</div>
+                <div class="clog-node"><i></i></div>
+                <div class="clog-card">
+                    <h4>Découverte du HTML &amp; CSS</h4>
+                    <p>Premiers pas dans la création de pages web statiques. Apprentissage des bases du langage pour structurer une page, et du CSS pour la mise en forme et l'ergonomie.</p>
+                </div>
+            </div>
+            <div class="clog-entry">
+                <div class="clog-date">FÉV 2024</div>
+                <div class="clog-node"><i></i></div>
+                <div class="clog-card">
+                    <h4>Premier mini-site interactif</h4>
+                    <p>Réalisation d'un site de présentation personnelle avec menu, ancres de navigation, et galerie d'images. Compréhension d'une organisation de code propre et réutilisable.</p>
+                </div>
+            </div>
+            <div class="clog-entry">
+                <div class="clog-date">MARS 2024</div>
+                <div class="clog-node"><i></i></div>
+                <div class="clog-card">
+                    <h4>Découverte du JavaScript</h4>
+                    <p>Ajout d'interactions dynamiques : burger menu, dark mode, formulaires réactifs. Appropriation progressive du DOM et des événements utilisateur.</p>
+                </div>
+            </div>
+            <div class="clog-entry">
+                <div class="clog-date">DÉC 2024</div>
+                <div class="clog-node"><i></i></div>
+                <div class="clog-card">
+                    <h4>Passage aux frameworks modernes</h4>
+                    <p>Apprentissage de TypeScript, React et Next.js. Découverte de l'écosystème moderne — typage statique, composants réutilisables, outils de build — et premières intégrations de bases de données.</p>
+                </div>
+            </div>
+            <div class="clog-entry">
+                <div class="clog-date">OCT 2025</div>
+                <div class="clog-node"><i></i></div>
+                <div class="clog-card">
+                    <h4>Projet BambooRush — site complet</h4>
+                    <p>Structure plus ambitieuse avec composants réutilisables, animations fluides, design responsive et optimisation visuelle. Formulaire fonctionnel via EmailJS.</p>
+                </div>
+            </div>
+            <div class="clog-entry">
+                <div class="clog-date">NOV 2025</div>
+                <div class="clog-node"><i></i></div>
+                <div class="clog-card">
+                    <h4>ScanAvis — application SaaS B2B</h4>
+                    <p>Premier vrai projet orienté produit : application complète en Next.js, TypeScript et Supabase — authentification, tableau de bord, génération de QR codes et gestion des abonnements pour les restaurateurs.</p>
+                </div>
+            </div>
+            <div class="clog-entry is-milestone">
+                <div class="clog-date">DÉC 2025 →</div>
+                <div class="clog-node"><i></i></div>
+                <div class="clog-card milestone">
+                    <h4>Candidature en Licence Informatique — Valrose</h4>
+                    <p>Construction de ce portfolio pour structurer mes projets et ma progression, et candidature à l'Université Côte d'Azur pour approfondir l'algorithmique, la programmation orientée objet et les bases de données.</p>
+                </div>
+            </div>
+            <div class="clog-entry">
+                <div class="clog-date">2026</div>
+                <div class="clog-node"><i></i></div>
+                <div class="clog-card">
+                    <h4>WhatItCost — un jeu en production</h4>
+                    <p>Conception et mise en ligne d'un jeu web multijoueur (« devine le budget des films ») avec Next.js, l'API TMDB et une interface bilingue FR/EN. Mon premier projet déployé avec de vrais joueurs, un classement et un défi quotidien.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="motiv" id="motivations">
+    <div class="wrap">
+        <div class="shead reveal">
+            <span class="tagtxt">Mes Motivations</span>
+            <h2>Pourquoi la <em>Licence Informatique</em> ?</h2>
+            <p>Une formation qui correspond à ce que je fais déjà seul, en autodidacte — mais en plus solide et structuré.</p>
+        </div>
+
+        <div class="motiv-grid reveal">
+            <div class="m-card">
+                <div class="ic mono" style="color:#fff;">&lt;/&gt;</div>
+                <h4>Passion du code</h4>
+                <p>Créer des solutions logicielles me passionne. Chaque ligne de code est une opportunité de résoudre un vrai problème.</p>
+            </div>
+            <div class="m-card">
+                <div class="ic mono" style="color:#fff;">{ }</div>
+                <h4>Systèmes &amp; architecture</h4>
+                <p>Comprendre comment fonctionnent les systèmes informatiques me fascine, du matériel au logiciel.</p>
+            </div>
+            <div class="m-card">
+                <div class="ic mono" style="color:#fff;">∑</div>
+                <h4>Algorithmique</h4>
+                <p>L'optimisation et la logique algorithmique sont au cœur de mon intérêt pour l'informatique.</p>
+            </div>
+        </div>
+
+        <div class="goals-box reveal">
+            <h4>🎯 Objectifs après la Licence</h4>
+            <div class="goals-list">
+                <div>Maîtriser le développement full-stack</div>
+                <div>Contribuer à des projets open source</div>
+                <div>Développer des applications innovantes</div>
+                <div>Poursuivre en Master informatique</div>
+            </div>
+            <blockquote>« La Licence Informatique est pour moi le pont idéal entre la pratique que j'ai déjà et une vraie professionnalisation, pour concrétiser mes projets à plus grande échelle. »</blockquote>
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <div class="wrap">
+        <div class="shead reveal">
+            <span class="tagtxt">Contact</span>
+            <h2>Restons en <em>Contact</em></h2>
             <p>Intéressé par mon profil ? N'hésitez pas à me contacter pour discuter de mes projets ou de mon parcours.</p>
         </div>
-        <div id="contact-me">
-            <form>
-                <h3>
-                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail-icon lucide-mail"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
-                    Envoyez-moi un message 
-                </h3>
-                <div>
-                    <label>Nom complet</label>
-                    <input type="text" name="name" id="name" placeholder="Votre nom" >
-                </div>
-                <div>
-                    <label>Email</label>
-                    <input type="email" name="email" id="email" placeholder="votre@email.com">
-                </div>
-                <div>
-                    <label>Message</label>
-                    <textarea name="message" id="message" placeholder="votre message..." rows="4"></textarea>
-                </div>
-                <button type="submit" id="send-email">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send-icon lucide-send"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></svg>
-                    Envoyer le message
-                </button>
-            </form>
-            <div id="contact-infos">
-                <div id="localisation">
-                    <div>
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin-icon lucide-map-pin"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
-                    </div>
-                    <div>
-                        <p>localisation</p>
-                        <p>France</p>
-                    </div>
-                </div>
-                <div id="social-media">
-                    <p>Retrouvez-moi sur</p>
-                    <div>
-                        <a href="https://github.com/skyfun06">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github-icon lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
-                        </a>
-                        <a href="#">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin-icon lucide-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
-                        </a>
-                        <a href="#">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-text-icon lucide-file-text"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <footer>
-        <p>
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-code-xml-icon lucide-code-xml"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg>
-            Portfolio
-        </p>
-        <p>
-            Fait avec 
-            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="red" color="red" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-heart-icon lucide-heart"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></svg>
-            pour Parcoursup 2026
-        </p>
-        <p>React <span>•</span> TypeScript <span>•</span> Tailwind</p>
-    </footer>
 
-    <div class="popup" id="popup-bamboorush">
-        <div class="popup-content">
-            <div class="top-popup">
-                <div class="top-popup-infos">
-                    <div class="popup-logo">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-panda-icon lucide-panda"><path d="M11.25 17.25h1.5L12 18z"/><path d="m15 12 2 2"/><path d="M18 6.5a.5.5 0 0 0-.5-.5"/><path d="M20.69 9.67a4.5 4.5 0 1 0-7.04-5.5 8.35 8.35 0 0 0-3.3 0 4.5 4.5 0 1 0-7.04 5.5C2.49 11.2 2 12.88 2 14.5 2 19.47 6.48 22 12 22s10-2.53 10-7.5c0-1.62-.48-3.3-1.3-4.83"/><path d="M6 6.5a.495.495 0 0 1 .5-.5"/><path d="m9 12-2 2"/></svg>
-                    </div>
-                    <div>
-                        <h3>BambooRush</h3>
-                        <p>Site GPT (Get-Paid-To)</p>
-                    </div>
-                </div>
-                <button class="closeBtn" type="button" aria-label="Fermer la popup">
-                    <svg xmlns="http://www.w3.org/2000/svg" color="#fff" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x-icon lucide-x"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
-                </button>
+        <div class="contact-grid reveal">
+            <div class="c-panel">
+                <label for="name">Nom complet</label>
+                <input type="text" id="name" name="name" placeholder="Votre nom">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="votre@email.com">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="Votre message..."></textarea>
+                <button type="button" id="send-email" class="send">Envoyer le message</button>
             </div>
-            <div class="popup-infos">
-                <div>
-                    <h4>
-                        <svg xmlns="http://www.w3.org/2000/svg" color="#9c6bf1" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-code-xml-icon lucide-code-xml"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg>
-                        Description
-                    </h4>
-                    <p>BambooRush est une plateforme web permettant aux utilisateurs d'obtenir des récompenses en réalisant des offres et tâches en ligne. Le site propose un tableau de bord, un système de gains convertibles et une interface orientée utilisateur. Un projet complet mêlant design, fonctionnalités et expérience utilisateur.</p>
+            <div class="c-side">
+                <div class="c-panel">
+                    <h4>📍 Localisation</h4>
+                    <p>Côte d'Azur, France</p>
                 </div>
-                <div>
-                    <h4>
-                        <svg xmlns="http://www.w3.org/2000/svg" color="#39b58c" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-rocket-icon lucide-rocket"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>
-                        Technologies
-                    </h4>
-                    <div class="language">
-                        <p>HTML</p>
-                        <p>CSS</p>
-                        <p>React</p>
-                        <p>API</p>
-                        <p>Responsive Design</p>
+                <div class="c-panel">
+                    <h4>Retrouvez-moi sur</h4>
+                    <div class="social-row">
+                        <a href="https://github.com/skyfun06" target="_blank" rel="noopener noreferrer" title="GitHub">GH</a>
+                        <a href="https://whatitcost.fr/" target="_blank" rel="noopener noreferrer" title="WhatItCost">WI</a>
+                        <a href="#" title="CV">CV</a>
                     </div>
                 </div>
-                <div>
-                    <h4>
-                        <svg xmlns="http://www.w3.org/2000/svg" color="#f97f2b" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-triangle-alert-icon lucide-triangle-alert"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
-                        Défis rencontrés
-                    </h4>
-                    <p>
-                        Gérer une interface riche avec système d’offres, récompenses et pages multiples a demandé une organisation précise. Le responsive et les interactions dynamiques ont été un vrai travail d’optimisation. Ce projet m’a poussé à structurer mon code proprement.
-                    </p>
-                </div>
-                <div>
-                    <h4>
-                        <svg xmlns="http://www.w3.org/2000/svg" color="#ebb91d" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-lightbulb-icon lucide-lightbulb"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg>
-                        Ce que j'ai appris
-                    </h4>
-                    <p>J’ai renforcé mes compétences en intégration web, en logique JavaScript et en UX. Ce projet m’a appris à concevoir un site complet, responsive et centré utilisateur. Il m’a permis de gagner en autonomie et en rigueur de développement.</p>
-                </div>
-                <a href="https://bamboorush.com" class="visite">Accéder au site web</a>
             </div>
         </div>
-        
-    </div>
 
-    <div class="popup popup-scanavis" id="popup-scanavis">
-        <div class="popup-content">
-            <div class="top-popup">
-                <div class="top-popup-infos">
-                    <div class="popup-logo">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-qr-code-icon lucide-qr-code"><rect width="5" height="5" x="3" y="3" rx="1"/><rect width="5" height="5" x="16" y="3" rx="1"/><rect width="5" height="5" x="3" y="16" rx="1"/><path d="M21 16h-3a2 2 0 0 0-2 2v3"/><path d="M21 21v.01"/><path d="M12 7v3a2 2 0 0 1-2 2H7"/><path d="M3 12h.01"/><path d="M12 3h.01"/><path d="M12 16v.01"/><path d="M16 12h1"/><path d="M21 12v.01"/><path d="M12 21v-1"/></svg>
-                    </div>
-                    <div>
-                        <h3>ScanAvis</h3>
-                        <p>Collecte d'avis Google par QR code pour restaurateurs</p>
-                    </div>
-                </div>
-                <button class="closeBtn" type="button" aria-label="Fermer la popup">
-                    <svg xmlns="http://www.w3.org/2000/svg" color="#fff" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x-icon lucide-x"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
-                </button>
-            </div>
-            <div class="popup-infos">
-                <div>
-                    <h4>
-                        <svg xmlns="http://www.w3.org/2000/svg" color="#9c6bf1" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-code-xml-icon lucide-code-xml"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg>
-                        Description
-                    </h4>
-                    <p>ScanAvis est une application SaaS B2B destinée aux restaurateurs. Elle permet de générer des QR codes personnalisés qui redirigent les clients vers la page Google Avis du restaurant. L'établissement dispose d'un tableau de bord pour suivre l'historique des retours, gérer son profil et configurer ses QR codes. Le projet couvre l'authentification, l'onboarding, la gestion des abonnements et une interface d'administration.</p>
-                </div>
-                <div>
-                    <h4>
-                        <svg xmlns="http://www.w3.org/2000/svg" color="#39b58c" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-rocket-icon lucide-rocket"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>
-                        Technologies
-                    </h4>
-                    <div class="language">
-                        <p>Next.js 15</p>
-                        <p>TypeScript</p>
-                        <p>Supabase</p>
-                        <p>Tailwind CSS</p>
-                        <p>App Router</p>
-                    </div>
-                </div>
-                <div>
-                    <h4>
-                        <svg xmlns="http://www.w3.org/2000/svg" color="#f97f2b" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-triangle-alert-icon lucide-triangle-alert"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
-                        Défis rencontrés
-                    </h4>
-                    <p>
-                        Le principal défi a été de concevoir un système d'authentification et de gestion des sessions robuste avec Supabase SSR, tout en maintenant la sécurité des données via des politiques RLS (Row Level Security) côté base de données. L'intégration d'un tunnel de redirection intelligent pour maximiser les avis Google a également nécessité une réflexion poussée sur l'UX.
-                    </p>
-                </div>
-                <a href="https://qr-optimiser.vercel.app/" class="visite">Accéder au site web</a>
-            </div>
-        </div>
-        
+        <footer>
+            <span>&lt;/&gt; Portfolio</span>
+            <span>Candidature Licence Informatique — Université Côte d'Azur 2026</span>
+            <span>React · TypeScript · Tailwind</span>
+        </footer>
     </div>
+</section>
 
-    <div class="popup popup-framestudio" id="popup-framestudio">
-        <div class="popup-content">
-            <div class="top-popup">
-                <div class="top-popup-infos">
-                    <div class="popup-logo">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-panda-icon lucide-panda"><path d="M11.25 17.25h1.5L12 18z"/><path d="m15 12 2 2"/><path d="M18 6.5a.5.5 0 0 0-.5-.5"/><path d="M20.69 9.67a4.5 4.5 0 1 0-7.04-5.5 8.35 8.35 0 0 0-3.3 0 4.5 4.5 0 1 0-7.04 5.5C2.49 11.2 2 12.88 2 14.5 2 19.47 6.48 22 12 22s10-2.53 10-7.5c0-1.62-.48-3.3-1.3-4.83"/><path d="M6 6.5a.495.495 0 0 1 .5-.5"/><path d="m9 12-2 2"/></svg>
-                    </div>
-                    <div>
-                        <h3>FrameStudio</h3>
-                        <p>Studio digital spécialisé restauration</p>
-                    </div>
-                </div>
-                <button class="closeBtn" type="button" aria-label="Fermer la popup">
-                    <svg xmlns="http://www.w3.org/2000/svg" color="#fff" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x-icon lucide-x"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
-                </button>
-            </div>
-            <div class="popup-infos">
-                <div>
-                    <h4>
-                        <svg xmlns="http://www.w3.org/2000/svg" color="#9c6bf1" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-code-xml-icon lucide-code-xml"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg>
-                        Description
-                    </h4>
-                    <p>FrameStudio est un studio digital dédié à la création de sites web pour restaurants et établissements de restauration. Le projet vise à proposer des sites modernes, clairs et efficaces, pensés pour la visibilité en ligne, la mise en valeur des menus et l’interaction avec les clients. FrameStudio regroupe une approche design, une logique orientée utilisateur et des solutions adaptées aux besoins concrets des restaurateurs.</p>
-                </div>
-                <div>
-                    <h4>
-                        <svg xmlns="http://www.w3.org/2000/svg" color="#39b58c" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-rocket-icon lucide-rocket"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>
-                        Technologies
-                    </h4>
-                    <div class="language">
-                        <p>HTML</p>
-                        <p>CSS</p>
-                        <p>JavaScript</p>
-                        <p>React</p>
-                        <p>Responsive Design</p>
-                    </div>
-                </div>
-                <div>
-                    <h4>
-                        <svg xmlns="http://www.w3.org/2000/svg" color="#f97f2b" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-triangle-alert-icon lucide-triangle-alert"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
-                        Défis rencontrés
-                    </h4>
-                    <p>
-                        Le principal défi a été de concevoir une identité claire et professionnelle tout en restant accessible pour des clients non techniques. Il a fallu penser chaque page pour qu’elle soit compréhensible rapidement, aussi bien sur mobile que sur desktop. La structuration des offres, la lisibilité du contenu et l’expérience utilisateur ont demandé un travail important d’équilibre entre design et efficacité
-                    </p>
-                </div>
-                <div>
-                    <h4>
-                        <svg xmlns="http://www.w3.org/2000/svg" color="#ebb91d" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-lightbulb-icon lucide-lightbulb"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg>
-                        Ce que j'ai appris
-                    </h4>
-                    <p>Ce projet m’a permis de renforcer ma capacité à concevoir des sites orientés clients et non uniquement techniques. J’ai amélioré ma compréhension de l’expérience utilisateur, de la structuration d’un projet web complet et de la présentation claire de services. FrameStudio m’a aussi appris à penser un site comme un outil professionnel, au service d’un objectif précis.</p>
-                </div>
-                <a href="https://framestudioo.netlify.app/" class="visite">Accéder au site web</a>
-            </div>
-        </div>
-        
-    </div>
 </body>
 </html>
