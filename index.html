@@ -83,7 +83,7 @@
             <p>Du premier site statique à une application en ligne avec de vrais joueurs — chaque projet est une étape de mon apprentissage.</p>
         </div>
 
-        <div class="feature-card reveal">
+        <div class="feature-card reveal" data-project="whatitcost" role="button" tabindex="0">
             <div class="feature-visual">
                 <img src="/assets/whatitcost.png" alt="Aperçu du jeu WhatItCost">
                 <span class="film-badge">🎬 whatitcost.fr — en ligne</span>
@@ -105,7 +105,7 @@
         </div>
 
         <div class="proj-row reveal">
-            <div class="proj-card">
+            <div class="proj-card" data-project="bamboorush" role="button" tabindex="0">
                 <div class="proj-thumb"><img src="/assets/bamboorush.png" alt="Aperçu du projet BambooRush"></div>
                 <div class="proj-body">
                     <h4>BambooRush</h4>
@@ -114,7 +114,7 @@
                     <a href="https://bamboorush.com" target="_blank" rel="noopener noreferrer" class="feature-link">Voir plus →</a>
                 </div>
             </div>
-            <div class="proj-card">
+            <div class="proj-card" data-project="framestudio" role="button" tabindex="0">
                 <div class="proj-thumb"><img src="/assets/framestudio.png" alt="Aperçu du projet FrameStudio"></div>
                 <div class="proj-body">
                     <h4>FrameStudio</h4>
@@ -123,7 +123,7 @@
                     <a href="https://framestudioo.netlify.app/" target="_blank" rel="noopener noreferrer" class="feature-link">Voir plus →</a>
                 </div>
             </div>
-            <div class="proj-card">
+            <div class="proj-card" data-project="scanavis" role="button" tabindex="0">
                 <div class="proj-thumb"><img src="/assets/scanavis.png" alt="Aperçu du projet ScanAvis"></div>
                 <div class="proj-body">
                     <h4>ScanAvis</h4>
@@ -309,6 +309,45 @@
         </footer>
     </div>
 </section>
+
+<!-- ---------- MODALE DÉTAIL PROJET ---------- -->
+<div class="pm-overlay" id="proj-modal" aria-hidden="true">
+    <div class="pm-dialog" role="dialog" aria-modal="true" aria-labelledby="pm-title">
+        <button class="pm-close" id="pm-close" aria-label="Fermer">✕</button>
+
+        <div class="pm-head">
+            <span class="pm-status" id="pm-status"></span>
+            <h3 id="pm-title"></h3>
+            <p class="pm-tagline" id="pm-tagline"></p>
+        </div>
+
+        <div class="pm-body">
+            <div class="pm-block">
+                <span class="pm-label">📌 Le projet en bref</span>
+                <p id="pm-brief"></p>
+            </div>
+
+            <div class="pm-block">
+                <span class="pm-label">🎯 Ce que ça m'a appris</span>
+                <ul id="pm-learn"></ul>
+            </div>
+
+            <div class="pm-block">
+                <span class="pm-label">🧩 Les points compliqués</span>
+                <ul id="pm-hard"></ul>
+            </div>
+
+            <div class="pm-block">
+                <span class="pm-label">⚙️ Stack technique</span>
+                <div class="pm-tags" id="pm-stack"></div>
+            </div>
+        </div>
+
+        <div class="pm-foot">
+            <a id="pm-link" href="#" target="_blank" rel="noopener noreferrer" class="pm-visit"></a>
+        </div>
+    </div>
+</div>
 
 </body>
 </html>
